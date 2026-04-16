@@ -1,0 +1,101 @@
+.container{
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-left: 50px ;
+}
+.box-1{
+    display: flex;
+    gap: 35px;
+    margin: auto;
+    margin: 25px;
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: solid;
+    color: goldenrod;
+}
+button{
+    background-color: rgb(242, 238, 235);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+button:hover{
+    background-color: goldenrod;
+    color: white;
+}
+.box-2{
+    background-image: url(./images/1548787919703.jpg);
+    min-width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h2{
+    color: goldenrod;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h3{
+    text-align: center;
+    line-height: 35px;
+    white-space: wrap;
+    word-spacing: 5px;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container-1{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+.img1{
+    margin-left: 50px;
+    width: 320px;
+    height: 150px;
+    margin-top: 20px;
+}
+.img2{
+    width: 320px;
+    height: 150px;
+    margin-top: 20px;
+}
+.img3{
+    width: 320px;
+    height: 150px;
+    margin-top: 20px;
+}
+.img4{
+    margin-right: 50px;
+    width: 320px;
+    height: 150px;
+    margin-top: 20px;
+}
+.h3-11{
+    margin-left: 50px;
+    color: goldenrod;
+}
+.h3-1{
+    text-indent: 2px;
+    color: goldenrod;
+
+}
+.h5-1{
+    margin-left: 50px;
+}
+h5{
+    color: grey;
+    word-spacing: 3px;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+
